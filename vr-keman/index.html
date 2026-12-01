@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#1b1d22" />
+  <title>VR Keman</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icons/icon-192.png" />
+  <style>
+    html, body { margin: 0; height: 100%; background: #1b1d22; overflow: hidden; font-family: system-ui, sans-serif; }
+    #hud { position: absolute; top: 12px; left: 12px; color: #ddd; font-size: 13px; line-height: 1.5; pointer-events: none; }
+    #xr-bar { position: absolute; bottom: 24px; left: 50%; transform: translateX(-50%); display: flex; gap: 12px; }
+    #xr-bar button {
+      font: 600 16px system-ui, sans-serif; color: #fff; background: #8a3d12;
+      border: 1px solid #c89a5a; border-radius: 8px; padding: 12px 28px; cursor: pointer;
+    }
+    #xr-bar button:disabled { opacity: .35; cursor: not-allowed; }
+  </style>
+  <script type="module" crossorigin src="./assets/index-B_2q0d6J.js"></script>
+</head>
+<body>
+  <div id="hud">VR Keman</div>
+  <script>
+    if ('serviceWorker' in navigator && location.hostname !== 'localhost') {
+      addEventListener('load', () => navigator.serviceWorker.register('./sw.js'));
+    }
+  </script>
+</body>
+</html>

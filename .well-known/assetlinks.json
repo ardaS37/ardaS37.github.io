@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.vrkeman.quest",
+      "sha256_cert_fingerprints": [
+        "A0:06:28:9F:20:55:73:B6:1F:77:7C:D5:06:C6:70:9C:01:D0:05:DF:F3:35:6A:90:27:EA:53:4D:56:75:A6:16"
+      ]
+    }
+  }
+]
